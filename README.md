@@ -6,7 +6,7 @@ Public conceptual architecture for agentic content operations and learning exper
 
 Reference technology: **TagMango** — Learning commerce, courses and community.
 
-Alternatives: Thinkific, Teachable, Kajabi, LearnWorlds, Mighty Networks, Graphy, Moodle.
+Alternatives: Thinkific, Teachable, Kajabi, LearnWorlds, Mighty Networks, Graphy, Moodle, Zenler (New Zenler).
 
 ### Live Learning Experience Engine
 
@@ -88,3 +88,8 @@ Alternatives: Cloudflare Pages, Netlify, Vercel, GitLab Pages, Firebase Hosting,
 
 ## Governance
 Founder approval gates and human Business AI Ops Intern; VEED and Canva for production. Seven Agentic Enterprise Domains: HCM, CX, Finance, Procurement, SCM, BTM, Leadership. Alternatives are examples, not verified equivalents. No operational records or internal links.
+
+
+## Layered architecture simulation
+
+The public showcase includes nine interacting layers, step-by-step playback, speed controls, explicit founder approval gates, rework paths, event history, and cross-cutting governance. It uses fictional data and does not invoke live integrations.
