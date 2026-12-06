@@ -90,6 +90,6 @@ Alternatives: Cloudflare Pages, Netlify, Vercel, GitLab Pages, Firebase Hosting,
 Founder approval gates and human Business AI Ops Intern; VEED and Canva for production. Seven Agentic Enterprise Domains: HCM, CX, Finance, Procurement, SCM, BTM, Leadership. Alternatives are examples, not verified equivalents. No operational records or internal links.
 
 
-## Layered architecture simulation
+## BPMN 2.0 process simulation
 
-The public showcase includes nine interacting layers, step-by-step playback, speed controls, explicit founder approval gates, rework paths, event history, and cross-cutting governance. It uses fictional data and does not invoke live integrations.
+Five swimlanes represent responsibilities within a single process pool. Start and end events, user and service tasks, exclusive decision gateways, solid sequence flows and pink rework paths follow BPMN visual conventions. The illustrative token simulator supports playback speeds, step-by-step execution, founder approval and rework; it does not invoke live integrations. Platform website icons identify relevant tools.
