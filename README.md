@@ -93,3 +93,7 @@ Founder approval gates and human Business AI Ops Intern; VEED and Canva for prod
 ## BPMN 2.0 process simulation
 
 Five swimlanes represent responsibilities within a single process pool. Start and end events, user and service tasks, exclusive decision gateways, solid sequence flows and pink rework paths follow BPMN visual conventions. The illustrative token simulator supports playback speeds, step-by-step execution, founder approval and rework; it does not invoke live integrations. Platform website icons identify relevant tools.
+
+## Active TagMango workflow
+
+From 2027 Week 1 (4 January IST), use [`/tagmango-vlcp`](https://nbnayak88.github.io/learning-township/ai-skill-lab/?skill=tagmango-vlcp). Select only `shared_screen_with_speaker_view` and verify `Recording Url` in column F. Save requested learning artifacts in the confirmed ISO week’s `03 - Output Videos` folder. Keep original recordings and agreed scopes separate. The older recording-only and VTT-only commands are legacy; preserve historical files.
